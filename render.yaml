@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: rai-10-k
+    runtime: python
+    plan: free
+    region: singapore
+    buildCommand: pip install -r requirements.txt
+    startCommand: python app.py
+    autoDeploy: true
+    envVars:
+      - key: ADMIN_PASSWORD
+        sync: false
